@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form">
+        <h1>Add New Todo</h1>
+        <input type="text" id="todo-input" placeholder="Enter a new todo">
+        <button id="add-todo-btn">Add Todo</button>
+    </div>
+    <div id="todo-list">
+        <div class="todo-item" id="section-new" data-section="new">
+            <span>New Tasks</span>
+            <div class="tasks" id="tasks-new"></div>
+        </div>
+        <div class="todo-item" id="section-in" data-section="inProgress">
+            <span>Task In Progress</span>
+            <div class="tasks" id="tasks-in"></div>
+        </div>
+        <div class="todo-item" id="section-completed" data-section="completed">
+            <span>Completed Tasks</span>
+            <div class="tasks" id="tasks-completed"></div>
+        </div>
+    </div>
+   
+    
+
+   <script src="server.js"></script>
+</body>
+</html>
